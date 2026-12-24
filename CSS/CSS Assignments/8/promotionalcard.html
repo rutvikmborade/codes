@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #f2f2f2;
+            font-family: Arial;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card
+        {
+            width: 340px;
+           background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .image{
+            height: 250px;
+            background: #1596ad;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .image img{
+           
+            width: 85%;
+            height: 85%;
+            object-fit: contain;
+        }
+        .discount{
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: tomato;
+            border-radius: 15px;
+            padding: 7px 12px;
+            color: white;
+        }
+        .icons{
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            right: 15px;
+            top: 15px;
+        }
+        .icons span{
+            background: white;
+            border-radius: 50%;
+            width: 35px;
+            height: 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .timer{
+            position: absolute;
+            display: flex;
+            height: 70px;
+            justify-content: space-around;
+           
+            align-items: center;
+            padding: 12px;
+            border-radius: 12px;
+            background-color: orange;
+           bottom: -45px;
+           width: 85%;
+        }
+        .details{
+            display: flex;
+            flex-direction: column
+            ;
+            gap: 12px;
+            padding: 45px 20px 20px;
+        }
+        .catagory{
+            color: gray;
+            margin-left: 0;
+        }
+        .name{
+            margin: 0;
+        }
+
+        .price{
+            font-size: 21px;
+            font-weight: bold;
+        }
+        .price span{
+            color: gray;
+            font-size: 14px;
+            text-decoration: line-through;
+        }
+        .rating{
+            margin-top: 10px;
+            margin: 0;
+            position: absolute;
+            right: 250px;
+            bottom: 250px;
+        }
+        .price{
+           padding-left: 20px;
+           margin-top: 0;
+            
+        }
+    </style>
+</head>
+<body>
+    <div  class="card">
+        <div class="image">
+            <img src="assets/images/Glossy Wooden Stool with Crossbars.png" alt="wooden stool">
+            <div class="discount">30% OFF</div>
+            <div class="icons">
+                
+                <span>♡</span>
+                <span>⛶</span>
+                <span>🛒</span>
+    
+            </div>
+            <div class="timer">
+                <div><h2>02</h2>Days</div>
+                <div><h2>12</h2>Hours</div>
+                <div><h2>47</h2>Mins</div>
+                <div><h2>28</h2>Sec</div>
+
+            </div>
+        </div>
+        <div class="details">
+        <p class="catagory">Aeroline Pro Chair</p>
+        <div class="name-rating"></div>
+        <h3 class="name">JetBlack with Amber stich</h3>
+        
+        </div>
+        <span class="rating">⭐ 4.9</span>
+        <p class="price">
+            $280.00 <span>$680.00</span>
+        </p>
+    </div>
+</div>
+    
+</body>
+</html>
