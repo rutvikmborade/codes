@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       *{
+        background: #eeee;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+       }
+       .container{
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       }
+       .profile-card{
+        width: 380px;
+        border-radius: 25px;
+        padding: 12px;
+        box-shadow: 0px 5px 20px #0002;
+       }
+       .cover{
+        height: 160px;
+        background: #dce5e8;
+        border-radius: 20px;
+       }
+       .image{
+        position: relative;
+        margin-top: -45px;
+        width: 100px;
+        margin-left: 20px;
+        border-radius: 50%;
+
+       }
+       .image img{
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 5px solid black;
+       }
+       .heading{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+
+       }
+       .Role{
+        font-size: 14px;
+        color: gray;
+       }
+       .Bio{
+        font-size: 14px;
+        color: gray;
+        text-align: left;
+       }
+       .Data{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 25px;
+        
+       }
+       .Data div{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+       }
+       .Data span{
+        color: gray;
+        font-size: 12px;
+      
+       }
+       button{
+        background-color: rgb(27, 97, 210);
+        color: white;
+        font-weight: bolder;
+        border-radius: 20px;
+       }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile-card">
+            <div class="cover"></div>
+            <div class="image">
+                <img src="assets/images/alice margin.avif" alt="">
+            </div>
+            <div class="heading"><h2>Alice Marlin</h2>
+            <button>Follow</button>
+        </div>
+        <p class="Role">UI/UX Designer</p>
+        <p class="Bio">
+            Building Websites and Webapps with <br>
+            Seamless Use Experience Across Devices.
+        </p>
+        <div class="Data">
+            <div>
+                <strong>82.6K</strong>
+                <span>Likes</span>
+            </div>
+            <div>
+                <strong>894</strong>
+                <span>Posts</span>
+            </div>
+            <div>
+                <strong>7.2K</strong>
+                <span>
+                    Followers
+                </span>
+            </div>
+    
+        </div>
+
+        </div>
+    </div>
+</body>
+</html>
